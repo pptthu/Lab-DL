@@ -50,3 +50,12 @@ labs/lab3/outputs/_smoke/*
 
 # Course slides, local only (copyrighted) / Slide môn học, chỉ để trên máy (có bản quyền)
 tailieu/
+
+# Lab 1: commit result tables, logs, figures cited in the lab report; not models, smoke runs
+# Lab 1: commit bảng kết quả, log, hình mà báo cáo lab trích dẫn; không commit model, smoke run
+!labs/lab1/outputs/results/*
+!labs/lab1/outputs/logs/*
+!labs/lab1/outputs/figures/*
+
+# Local report files (may contain student IDs) / Báo cáo trên máy (có thể chứa MSSV)
+docs/report/

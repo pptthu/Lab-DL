@@ -1,0 +1,3 @@
+name,role,run_name,ckpt_path,best_epoch,val_loss,val_acc,val_acc_in_log,test_loss,test_acc,threshold,meets_threshold
+baseline,baseline,20261114_013050_baseline,labs/lab1/outputs/models/20261114_013050_baseline_best.pt,8,0.2942625885804494,0.8896666666666667,0.8896666666666667,0.32390792425870896,0.886,0.87,True
+larger_network,selected,20261114_013314_larger_network,labs/lab1/outputs/models/20261114_013314_larger_network_best.pt,7,0.3008837958971659,0.8928333333333334,0.8928333333333334,0.3315226326465607,0.8846,0.87,

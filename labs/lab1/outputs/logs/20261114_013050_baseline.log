@@ -1,0 +1,23 @@
+=== RUN START 2026-11-14T01:30:53+07:00 ===
+run: 20261114_013050_baseline | seed: 42 | device: cpu
+config: hidden_sizes=[256, 128] lr=0.001 optimizer=adam dropout=0.0 weight_decay=0.0 batch_size=64 max_epochs=30
+early_stopping: monitor=val_loss patience=5 min_delta=0.0001
+architecture: MLP 784-256-128-10 (ReLU) | params: 235,146
+data: train=54000 val=6000 | split: labs/lab1/data/splits/train_val_split.json
+epoch,train_loss,train_acc,val_loss,val_acc,lr,time_s
+1,0.469077,0.829574,0.382419,0.856500,0.001,6.48
+2,0.347651,0.873204,0.360962,0.863167,0.001,6.44
+3,0.310819,0.884333,0.339966,0.871000,0.001,6.42
+4,0.287537,0.892111,0.320232,0.876167,0.001,5.54
+5,0.267004,0.900741,0.301814,0.890500,0.001,5.58
+6,0.252493,0.905241,0.299535,0.890000,0.001,5.73
+7,0.238214,0.910648,0.298115,0.893000,0.001,6.72
+8,0.222377,0.915537,0.294263,0.889667,0.001,8.56
+9,0.212823,0.920519,0.305093,0.891167,0.001,6.58
+10,0.199913,0.922944,0.320150,0.888333,0.001,7.26
+11,0.191006,0.927556,0.318149,0.894667,0.001,6.50
+12,0.180582,0.931148,0.322871,0.895167,0.001,6.34
+13,0.172413,0.934759,0.326334,0.895500,0.001,6.56
+=== RUN END 2026-11-14T01:32:18+07:00 ===
+best_epoch: 8 | stopped_epoch: 13 | stop_reason: early_stopping | best_val_loss: 0.294263 | best_val_acc: 0.889667
+best_ckpt: labs/lab1/outputs/models/20261114_013050_baseline_best.pt | last_ckpt: labs/lab1/outputs/models/20261114_013050_baseline_last.pt

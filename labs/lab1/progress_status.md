@@ -174,6 +174,7 @@ Các số này thay thế mọi kết quả trên CSV Kaggle; README, notebook v
 - 2026-11-14 Thư: notebook dựng lại chỉ đọc `outputs/` (0 lỗi); model card `docs/models/`; mục "Kết quả audit" trong 6 file phase; viết lại README, `project_description.md`
 - 2026-11-14 Thư: `notebook`: khôi phục Stage 0–4 của Toàn (ô và output như bản cũ, chỉ ô setup bỏ import `compare_pairs` đã xoá và nạp `run_summary.json`); phần B giữ thứ tự Stage 5–10 cũ (train baseline, val + báo cáo lớp, lỗi Shirt, hình, thí nghiệm, test) theo desc mới, không train, markdown rút gọn -> chạy lại 0 lỗi, output Stage 1–4 trùng bản cũ
 - 2026-11-14 Thư: `notebook`: output phần B chỉ in số liệu (bỏ các dòng nhận xét), phép kiểm giữ bằng `assert`; `docs/`: viết gọn README, `project_description.md`, 5 file phase phần B (`train`, `evaluate`, `experiment`, `visualize`, `demo`); đóng các mục còn mở -> notebook chạy lại 0 lỗi; `pytest` 64 passed
+- 2026-11-30 Thư: `.gitignore`: thêm ngoại lệ để commit `outputs/results`, `outputs/logs`, `outputs/figures` của lần chạy normal 14/11 (báo cáo Lab mục 1.7 trích dẫn các file này); không commit model, `_smoke`, `demo`; file giữ nguyên, không chạy lại -> quét không có thông tin cá nhân; `pytest labs/lab1/tests tests` 64 passed
 
 ## Vấn đề mở
 - Đã xử lý: tham số `val_fraction` bị thêm nhầm vào `preprocessing.py` của Member A và đã xóa ở commit `e14d58e`; `main.py` và notebook dùng trực tiếp `val_ratio=0.1` để giữ nguyên module và docstring của Member A.
