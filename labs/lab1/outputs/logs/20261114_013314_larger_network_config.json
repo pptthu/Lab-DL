@@ -1,0 +1,38 @@
+{
+  "run": "20261114_013314_larger_network",
+  "started_at": "2026-11-14T01:33:14+07:00",
+  "device": "cpu",
+  "batch_size": 64,
+  "data": "train=54000 val=6000",
+  "split": "labs/lab1/data/splits/train_val_split.json",
+  "normalize": {
+    "mean": 0.2858857184540483,
+    "std": 0.35296029211709784
+  },
+  "seed": 42,
+  "config": {
+    "hidden_sizes": [
+      512,
+      256,
+      128
+    ],
+    "lr": 0.001,
+    "dropout": 0.0,
+    "optimizer_name": "adam",
+    "weight_decay": 0.0,
+    "epochs": 30,
+    "seed": 42,
+    "name": "larger_network"
+  },
+  "architecture": "MLP 784-512-256-128-10 (ReLU)",
+  "params": 567434,
+  "max_epochs": 30,
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 5,
+    "min_delta": 0.0001
+  },
+  "max_batches": null,
+  "best_ckpt": "labs/lab1/outputs/models/20261114_013314_larger_network_best.pt",
+  "last_ckpt": "labs/lab1/outputs/models/20261114_013314_larger_network_last.pt"
+}
